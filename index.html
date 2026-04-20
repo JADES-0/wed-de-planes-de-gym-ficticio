@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APEX — Tu cuerpo, tus reglas</title>
+  <meta name="description" content="La app de fitness todo en uno. Workouts, nutrición y comunidad en un solo lugar. Disponible en iOS y Android.">
+  <meta property="og:title" content="APEX — La app de fitness todo en uno">
+  <meta property="og:description" content="Workouts, nutrición y comunidad. Descargá gratis.">
+  <link rel="stylesheet" href="apex_style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAV
+  ═══════════════════════════════════════ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-mark">A</span>
+        APEX
+      </a>
+
+      <nav class="nav__links" aria-label="Navegación principal">
+        <a href="#features"     class="nav__link">Funciones</a>
+        <a href="#how-it-works" class="nav__link">Cómo funciona</a>
+        <a href="#pricing"      class="nav__link">Planes</a>
+        <a href="#community"    class="nav__link">Comunidad</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#pricing" class="btn btn--ghost btn--sm">Ver planes</a>
+        <a href="#download" class="btn btn--primary btn--sm">Descargar gratis</a>
+      </div>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__links">
+      <a href="#features"     class="mobile-menu__link">Funciones</a>
+      <a href="#how-it-works" class="mobile-menu__link">Cómo funciona</a>
+      <a href="#pricing"      class="mobile-menu__link">Planes</a>
+      <a href="#community"    class="mobile-menu__link">Comunidad</a>
+      <a href="#download"     class="mobile-menu__link accent">Descargar gratis</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero__ambient" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+
+        <div class="hero__content">
+          <div class="hero__eyebrow reveal">
+            <span class="eyebrow-dot"></span>
+            <span>Más de 140.000 usuarios activos</span>
+          </div>
+
+          <h1 class="hero__title reveal reveal-d1">
+            Un cuerpo<br>
+            <em class="hero__title-accent">más fuerte</em><br>
+            empieza hoy
+          </h1>
+
+          <p class="hero__desc reveal reveal-d2">
+            Workouts adaptados a tu nivel, seguimiento de nutrición en tiempo real
+            y una comunidad que te empuja cuando más lo necesitás.
+            Todo en una sola app, gratis.
+          </p>
+
+          <div class="hero__actions reveal reveal-d3">
+            <a href="#download" class="btn btn--primary btn--lg">
+              Descargar gratis
+              <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#how-it-works" class="btn btn--ghost btn--lg">Ver cómo funciona</a>
+          </div>
+
+          <div class="hero__social-proof reveal reveal-d4">
+            <div class="avatars">
+              <span class="avatar avatar--1" aria-hidden="true"></span>
+              <span class="avatar avatar--2" aria-hidden="true"></span>
+              <span class="avatar avatar--3" aria-hidden="true"></span>
+              <span class="avatar avatar--4" aria-hidden="true"></span>
+            </div>
+            <div class="hero__social-text">
+              <span class="hero__rating">★★★★★</span>
+              <span>4.9 — App Store &amp; Google Play</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PHONE MOCKUP -->
+        <div class="hero__mockup reveal reveal-d2" aria-hidden="true">
+          <div class="phone">
+            <div class="phone__frame">
+              <div class="phone__notch"></div>
+              <div class="phone__screen">
+
+                <!-- App UI inside phone -->
+                <div class="app-header">
+                  <span class="app-header__greeting">Buenos días, Mateo</span>
+                  <div class="app-header__avatar"></div>
+                </div>
+
+                <div class="app-streak">
+                  <div class="app-streak__label">Racha actual</div>
+                  <div class="app-streak__num">23 <span>días</span></div>
+                </div>
+
+                <div class="app-rings">
+                  <div class="ring-wrap">
+                    <svg class="ring-svg" viewBox="0 0 64 64">
+                      <circle class="ring-track" cx="32" cy="32" r="28"/>
+                      <circle class="ring-fill ring-fill--move" cx="32" cy="32" r="28" style="--pct:0.78"/>
+                    </svg>
+                    <span class="ring-label">Mov.</span>
+                  </div>
+                  <div class="ring-wrap">
+                    <svg class="ring-svg" viewBox="0 0 64 64">
+                      <circle class="ring-track" cx="32" cy="32" r="28"/>
+                      <circle class="ring-fill ring-fill--exercise" cx="32" cy="32" r="28" style="--pct:0.55"/>
+                    </svg>
+                    <span class="ring-label">Ejerc.</span>
+                  </div>
+                  <div class="ring-wrap">
+                    <svg class="ring-svg" viewBox="0 0 64 64">
+                      <circle class="ring-track" cx="32" cy="32" r="28"/>
+                      <circle class="ring-fill ring-fill--stand" cx="32" cy="32" r="28" style="--pct:0.90"/>
+                    </svg>
+                    <span class="ring-label">De pie</span>
+                  </div>
+                </div>
+
+                <div class="app-card-workout">
+                  <div class="app-card-workout__label">Próximo workout</div>
+                  <div class="app-card-workout__name">Upper Body Strength</div>
+                  <div class="app-card-workout__meta">
+                    <span>45 min</span>
+                    <span>·</span>
+                    <span>8 ejercicios</span>
+                  </div>
+                  <div class="app-card-workout__bar">
+                    <div class="app-card-workout__progress" style="width:62%"></div>
+                  </div>
+                </div>
+
+                <div class="app-macros">
+                  <div class="macro">
+                    <div class="macro__val">1.847</div>
+                    <div class="macro__key">kcal</div>
+                  </div>
+                  <div class="macro">
+                    <div class="macro__val">147g</div>
+                    <div class="macro__key">proteína</div>
+                  </div>
+                  <div class="macro">
+                    <div class="macro__val">62g</div>
+                    <div class="macro__key">grasa</div>
+                  </div>
+                </div>
+
+              </div><!-- /phone__screen -->
+            </div>
+          </div>
+
+          <!-- Floating badges -->
+          <div class="badge-float badge-float--tl">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2l2.4 5 5.6.8-4 3.9.9 5.5L10 14.5l-5 2.7.9-5.5L2 7.8l5.6-.8L10 2z" stroke="#22C55E" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            <span>+320 kcal quemadas</span>
+          </div>
+          <div class="badge-float badge-float--br">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10l4 4 8-8" stroke="#6366F1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Objetivo semanal cumplido</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue__line"></span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         LOGOS / TRUST BAR
+    ═══════════════════════════════════════ -->
+    <section class="trust-bar">
+      <div class="container">
+        <p class="trust-bar__label">Destacado en</p>
+        <div class="trust-bar__logos">
+          <span class="trust-logo">TechCrunch</span>
+          <span class="trust-logo">Forbes</span>
+          <span class="trust-logo">Product Hunt</span>
+          <span class="trust-logo">Wired</span>
+          <span class="trust-logo">Men's Health</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FEATURES
+    ═══════════════════════════════════════ -->
+    <section class="section features" id="features">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Todo lo que necesitás</span>
+          <h2 class="section-title">Tres pilares.<br>Un solo lugar.</h2>
+          <p class="section-sub">
+            Sin apps de nutrición separadas, sin hojas de Excel para el gym,
+            sin grupos de WhatsApp para motivarte. Todo integrado y sincronizado.
+          </p>
+        </div>
+
+        <div class="features__grid">
+
+          <!-- Feature 1 — Workouts -->
+          <article class="feature-card feature-card--large reveal">
+            <div class="feature-card__icon icon--green">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 4v16M18 4v16M3 8h3M18 8h3M3 16h3M18 16h3M6 12h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Workouts adaptativos</h3>
+            <p class="feature-card__desc">
+              Más de 800 ejercicios con video demostrativo. Rutinas generadas por IA
+              según tu historial, nivel y equipamiento disponible.
+              Se ajustan solas si te salteás un día.
+            </p>
+            <ul class="feature-card__list">
+              <li>Planes para principiantes y avanzados</li>
+              <li>Gym, casa o al aire libre</li>
+              <li>Timer de descanso integrado</li>
+            </ul>
+          </article>
+
+          <!-- Feature 2 — Nutrition -->
+          <article class="feature-card reveal reveal-d1">
+            <div class="feature-card__icon icon--violet">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C8 2 4 6 4 10c0 5 8 12 8 12s8-7 8-12c0-4-4-8-8-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Nutrición sin contar</h3>
+            <p class="feature-card__desc">
+              Escaneá el código de barras de cualquier alimento y APEX registra
+              calorías y macros automáticamente. Base de datos con más de 2 millones
+              de productos en 40 países.
+            </p>
+          </article>
+
+          <!-- Feature 3 — Community -->
+          <article class="feature-card reveal reveal-d2">
+            <div class="feature-card__icon icon--amber">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/>
+                <circle cx="17" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M17 14c2.2.5 4 2.5 4 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Comunidad real</h3>
+            <p class="feature-card__desc">
+              Challenges semanales, grupos por objetivo y un feed donde la gente
+              muestra progreso real, no fotos de cuerpos imposibles.
+            </p>
+          </article>
+
+          <!-- Feature 4 — AI Coach -->
+          <article class="feature-card feature-card--accent reveal reveal-d1">
+            <div class="feature-card__icon icon--white">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title feature-card__title--light">Coach IA personal</h3>
+            <p class="feature-card__desc feature-card__desc--light">
+              Respondé preguntas sobre tu entrenamiento a cualquier hora.
+              El coach analiza tu historial y da recomendaciones específicas para vos,
+              no genéricas de internet.
+            </p>
+            <span class="feature-card__tag">Incluido en Pro</span>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         HOW IT WORKS
+    ═══════════════════════════════════════ -->
+    <section class="section how-it-works" id="how-it-works">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Simple por diseño</span>
+          <h2 class="section-title">En marcha en<br>menos de 5 minutos</h2>
+        </div>
+
+        <div class="steps">
+
+          <div class="step reveal">
+            <div class="step__number">01</div>
+            <div class="step__content">
+              <h3 class="step__title">Descargá y creá tu perfil</h3>
+              <p class="step__desc">
+                Tres preguntas: tu objetivo, tu nivel actual y cuántos días
+                por semana podés entrenar. Sin formularios interminables.
+              </p>
+            </div>
+            <div class="step__visual step__visual--a" aria-hidden="true">
+              <div class="step-ui step-ui--profile">
+                <div class="step-ui__row">
+                  <div class="step-ui__label">Mi objetivo</div>
+                  <div class="step-ui__chip chip--active">Ganar músculo</div>
+                </div>
+                <div class="step-ui__row">
+                  <div class="step-ui__chip">Perder peso</div>
+                  <div class="step-ui__chip">Resistencia</div>
+                </div>
+                <div class="step-ui__row step-ui__row--days">
+                  <div class="step-ui__day day--active">L</div>
+                  <div class="step-ui__day">M</div>
+                  <div class="step-ui__day day--active">X</div>
+                  <div class="step-ui__day">J</div>
+                  <div class="step-ui__day day--active">V</div>
+                  <div class="step-ui__day">S</div>
+                  <div class="step-ui__day">D</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step step--reverse reveal">
+            <div class="step__number">02</div>
+            <div class="step__content">
+              <h3 class="step__title">Recibís tu plan personalizado</h3>
+              <p class="step__desc">
+                La IA genera un programa completo de entrenamiento y nutrición
+                calibrado para tus datos. No un template genérico: uno calculado para vos.
+              </p>
+            </div>
+            <div class="step__visual step__visual--b" aria-hidden="true">
+              <div class="step-ui step-ui--plan">
+                <div class="step-plan__week">
+                  <div class="plan-day">
+                    <div class="plan-day__label">Lun</div>
+                    <div class="plan-day__name">Upper Body</div>
+                    <div class="plan-day__duration">45 min</div>
+                  </div>
+                  <div class="plan-day">
+                    <div class="plan-day__label">Mié</div>
+                    <div class="plan-day__name">Lower Body</div>
+                    <div class="plan-day__duration">50 min</div>
+                  </div>
+                  <div class="plan-day plan-day--rest">
+                    <div class="plan-day__label">Jue</div>
+                    <div class="plan-day__name">Descanso</div>
+                    <div class="plan-day__duration">—</div>
+                  </div>
+                  <div class="plan-day">
+                    <div class="plan-day__label">Vie</div>
+                    <div class="plan-day__name">Full Body</div>
+                    <div class="plan-day__duration">40 min</div>
+                  </div>
+                </div>
+                <div class="step-plan__cals">
+                  <span>Objetivo calórico:</span>
+                  <strong>2.240 kcal / día</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__number">03</div>
+            <div class="step__content">
+              <h3 class="step__title">Entrenás, comés, progresás</h3>
+              <p class="step__desc">
+                Registrás tus entrenamientos con un toque. Escaneás la comida
+                en segundos. La app aprende de tus resultados y ajusta
+                el plan cada semana.
+              </p>
+            </div>
+            <div class="step__visual step__visual--c" aria-hidden="true">
+              <div class="step-ui step-ui--progress">
+                <div class="progress-chart">
+                  <div class="chart-bar" style="height:40%"><span>S1</span></div>
+                  <div class="chart-bar" style="height:55%"><span>S2</span></div>
+                  <div class="chart-bar" style="height:50%"><span>S3</span></div>
+                  <div class="chart-bar" style="height:70%"><span>S4</span></div>
+                  <div class="chart-bar chart-bar--active" style="height:85%"><span>S5</span></div>
+                  <div class="chart-bar chart-bar--active" style="height:90%"><span>S6</span></div>
+                </div>
+                <div class="progress-stat">
+                  <span class="progress-stat__num">+4.2 kg</span>
+                  <span class="progress-stat__label">masa muscular en 6 semanas</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         STATS
+    ═══════════════════════════════════════ -->
+    <section class="section stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat reveal">
+            <div class="stat__num" data-count="140" data-suffix="k+">0</div>
+            <div class="stat__label">Usuarios activos</div>
+          </div>
+          <div class="stat reveal reveal-d1">
+            <div class="stat__num" data-count="4" data-suffix=".9★">0</div>
+            <div class="stat__label">Calificación en stores</div>
+          </div>
+          <div class="stat reveal reveal-d2">
+            <div class="stat__num" data-count="800" data-suffix="+">0</div>
+            <div class="stat__label">Ejercicios con video</div>
+          </div>
+          <div class="stat reveal reveal-d3">
+            <div class="stat__num" data-count="2" data-suffix="M">0</div>
+            <div class="stat__label">Alimentos en la base de datos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         TESTIMONIALS
+    ═══════════════════════════════════════ -->
+    <section class="section testimonials" id="community">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Resultados reales</span>
+          <h2 class="section-title">Lo que dice<br>la comunidad</h2>
+        </div>
+
+        <div class="testimonials__grid">
+
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial__text">
+              "Probé mil apps de gym. Esta es la única que realmente se adapta.
+              En 8 semanas bajé 6 kg sin morirme de hambre. La función de escaneo
+              de alimentos cambió todo."
+            </p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar t-av--1" aria-hidden="true"></div>
+              <div>
+                <div class="testimonial__name">Valentina Rojas</div>
+                <div class="testimonial__meta">San José · Perdió 6 kg en 8 semanas</div>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial testimonial--featured reveal reveal-d1">
+            <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial__text">
+              "El coach IA es lo mejor. Le pregunté si podía entrenar con una
+              lesión en el hombro y me armó una rutina completa evitando esa zona.
+              Ninguna app había hecho eso antes."
+            </p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar t-av--2" aria-hidden="true"></div>
+              <div>
+                <div class="testimonial__name">Diego Ureña</div>
+                <div class="testimonial__meta">Medellín · Usuario Pro desde hace 6 meses</div>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal reveal-d2">
+            <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+            <p class="testimonial__text">
+              "Entreno en casa sin equipo y pensé que no iba a funcionar.
+              El plan de bodyweight que me generó es brutal. Y la comunidad
+              de challenges me mantiene constante."
+            </p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar t-av--3" aria-hidden="true"></div>
+              <div>
+                <div class="testimonial__name">Camila Mora</div>
+                <div class="testimonial__meta">Bogotá · Entrena en casa 4x semana</div>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PRICING
+    ═══════════════════════════════════════ -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Sin trampa</span>
+          <h2 class="section-title">Gratis de verdad.<br>Pro si querés más.</h2>
+          <p class="section-sub">El plan gratuito no tiene límite de tiempo ni funciones escondidas.</p>
+        </div>
+
+        <div class="pricing__toggle reveal">
+          <button class="toggle-btn toggle-btn--active" id="toggleMonthly">Mensual</button>
+          <button class="toggle-btn" id="toggleAnnual">Anual <span class="toggle-save">−40%</span></button>
+        </div>
+
+        <div class="pricing__grid">
+
+          <div class="pricing-card reveal">
+            <div class="pricing-card__tier">Gratis</div>
+            <div class="pricing-card__price">
+              <span class="price-amount">$0</span>
+              <span class="price-period">para siempre</span>
+            </div>
+            <p class="pricing-card__desc">Para empezar y mantener el hábito sin gastar nada.</p>
+            <ul class="pricing-card__features">
+              <li class="feat feat--yes">3 planes de entrenamiento</li>
+              <li class="feat feat--yes">Registro de comida (escaneo)</li>
+              <li class="feat feat--yes">Acceso a la comunidad</li>
+              <li class="feat feat--yes">Historial de 30 días</li>
+              <li class="feat feat--no">Coach IA personal</li>
+              <li class="feat feat--no">Planes ilimitados</li>
+              <li class="feat feat--no">Análisis avanzado</li>
+              <li class="feat feat--no">Sin publicidad</li>
+            </ul>
+            <a href="#download" class="btn btn--ghost btn--full">Empezar gratis</a>
+          </div>
+
+          <div class="pricing-card pricing-card--pro reveal reveal-d1">
+            <div class="pricing-card__badge">Más popular</div>
+            <div class="pricing-card__tier">Pro</div>
+            <div class="pricing-card__price">
+              <span class="price-amount" id="proPrice">$9</span>
+              <span class="price-period" id="proPeriod">/ mes</span>
+            </div>
+            <p class="pricing-card__desc">Para los que van en serio y quieren resultados medibles.</p>
+            <ul class="pricing-card__features">
+              <li class="feat feat--yes">Todo lo del plan Gratis</li>
+              <li class="feat feat--yes">Coach IA personal 24/7</li>
+              <li class="feat feat--yes">Planes ilimitados adaptativos</li>
+              <li class="feat feat--yes">Análisis de cuerpo y progreso</li>
+              <li class="feat feat--yes">Sin publicidad</li>
+              <li class="feat feat--yes">Historial completo sin límite</li>
+              <li class="feat feat--yes">Acceso anticipado a funciones</li>
+              <li class="feat feat--yes">Soporte prioritario</li>
+            </ul>
+            <a href="#download" class="btn btn--primary btn--full">Probar Pro gratis 14 días</a>
+          </div>
+
+          <div class="pricing-card reveal reveal-d2">
+            <div class="pricing-card__tier">Equipo</div>
+            <div class="pricing-card__price">
+              <span class="price-amount">$6</span>
+              <span class="price-period">/ persona / mes</span>
+            </div>
+            <p class="pricing-card__desc">Para gyms, boxes y entrenadores que gestionan grupos.</p>
+            <ul class="pricing-card__features">
+              <li class="feat feat--yes">Todo de Pro</li>
+              <li class="feat feat--yes">Dashboard de entrenador</li>
+              <li class="feat feat--yes">Asignación de planes por usuario</li>
+              <li class="feat feat--yes">Reportes exportables</li>
+              <li class="feat feat--no">Desde 5 usuarios</li>
+            </ul>
+            <a href="mailto:hola@apexfit.app" class="btn btn--ghost btn--full">Hablar con ventas</a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         DOWNLOAD / CTA FINAL
+    ═══════════════════════════════════════ -->
+    <section class="section download" id="download">
+      <div class="container">
+        <div class="download__inner reveal">
+
+          <div class="download__content">
+            <span class="section-eyebrow">Listo para empezar</span>
+            <h2 class="download__title">
+              Descargá APEX.<br>
+              <em>Gratis, ahora.</em>
+            </h2>
+            <p class="download__desc">
+              Disponible en iOS y Android. Sin tarjeta de crédito.
+              Sin períodos de prueba limitados en el plan gratuito.
+            </p>
+            <div class="download__stores">
+              <a href="#" class="store-btn" aria-label="Descargar en App Store">
+                <svg class="store-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                </svg>
+                <div>
+                  <div class="store-btn__sub">Descargar en</div>
+                  <div class="store-btn__name">App Store</div>
+                </div>
+              </a>
+              <a href="#" class="store-btn" aria-label="Descargar en Google Play">
+                <svg class="store-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.18 23.76c.35.2.75.24 1.12.12L15.66 12 12 8.34 3.18 23.76zm17.09-12.01l-2.78-1.6-3.6 3.6 3.6 3.61 2.81-1.62c.8-.46.8-1.52-.03-1.99zM2.01 1.28C1.99 1.46 2 1.63 2 1.83v20.34c0 .2.01.37.03.55L13.41 12 2.01 1.28zm10.41 9.3l2.58-2.58L3.3.24C2.93.11 2.53.16 2.18.36l10.24 10.22z"/>
+                </svg>
+                <div>
+                  <div class="store-btn__sub">Disponible en</div>
+                  <div class="store-btn__name">Google Play</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="download__visual" aria-hidden="true">
+            <div class="download__phone-wrap">
+              <div class="phone phone--sm">
+                <div class="phone__frame">
+                  <div class="phone__notch"></div>
+                  <div class="phone__screen phone__screen--dark">
+                    <div class="dl-screen">
+                      <div class="dl-screen__title">Semana 3</div>
+                      <div class="dl-screen__sub">Tu mejor racha hasta ahora</div>
+                      <div class="dl-bars">
+                        <div class="dl-bar" style="--h:45%"></div>
+                        <div class="dl-bar" style="--h:60%"></div>
+                        <div class="dl-bar" style="--h:40%"></div>
+                        <div class="dl-bar" style="--h:80%"></div>
+                        <div class="dl-bar dl-bar--highlight" style="--h:95%"></div>
+                        <div class="dl-bar dl-bar--today" style="--h:70%"></div>
+                        <div class="dl-bar dl-bar--empty" style="--h:20%"></div>
+                      </div>
+                      <div class="dl-screen__cta">Seguir entrenando →</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FAQ
+    ═══════════════════════════════════════ -->
+    <section class="section faq">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Preguntas frecuentes</span>
+          <h2 class="section-title">Dudas comunes</h2>
+        </div>
+
+        <div class="faq__list reveal reveal-d1">
+
+          <div class="faq-item" data-faq>
+            <button class="faq-item__question" aria-expanded="false">
+              ¿El plan gratuito tiene fecha de vencimiento?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer">
+              No. El plan gratuito es gratuito para siempre, sin trucos.
+              Tenés acceso a 3 planes de entrenamiento, registro de comida y la comunidad
+              sin ningún límite de tiempo.
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq>
+            <button class="faq-item__question" aria-expanded="false">
+              ¿Funciona sin ir al gym?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer">
+              Completamente. Al crear tu perfil podés seleccionar "Casa sin equipo",
+              "Casa con mancuernas" o "Aire libre". La app genera un programa
+              con los recursos que tenés disponibles.
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq>
+            <button class="faq-item__question" aria-expanded="false">
+              ¿Puedo cancelar Pro cuando quiero?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer">
+              Sí, cancelás en cualquier momento desde la app o desde la configuración
+              de tu cuenta en App Store o Google Play. Sin penalidades, sin llamadas.
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq>
+            <button class="faq-item__question" aria-expanded="false">
+              ¿El coach IA reemplaza a un entrenador personal?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer">
+              Para la mayoría de usuarios, cubre más del 90% de lo que haría un entrenador:
+              programación, ajuste de cargas, respuesta a lesiones y seguimiento.
+              Si tenés objetivos muy específicos como competencia, puede ser un complemento
+              excelente a un entrenador humano.
+            </div>
+          </div>
+
+          <div class="faq-item" data-faq>
+            <button class="faq-item__question" aria-expanded="false">
+              ¿Sincroniza con Apple Watch o Garmin?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer">
+              Sí. APEX sincroniza con Apple Health, Google Fit, Garmin Connect y Fitbit.
+              Los datos de pasos, frecuencia cardíaca y sueño se importan automáticamente.
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">
+          <span class="nav__logo-mark">A</span>
+          APEX
+        </a>
+        <p class="footer__tagline">Tu cuerpo, tus reglas.</p>
+        <div class="footer__stores">
+          <a href="#" class="footer__store-link">App Store</a>
+          <span>·</span>
+          <a href="#" class="footer__store-link">Google Play</a>
+        </div>
+      </div>
+
+      <nav class="footer__links-group">
+        <div class="footer__col">
+          <div class="footer__col-title">Producto</div>
+          <a href="#features">Funciones</a>
+          <a href="#pricing">Precios</a>
+          <a href="#how-it-works">Cómo funciona</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div class="footer__col">
+          <div class="footer__col-title">Comunidad</div>
+          <a href="#">Blog</a>
+          <a href="#">Challenges</a>
+          <a href="#">Embajadores</a>
+          <a href="#">Referidos</a>
+        </div>
+        <div class="footer__col">
+          <div class="footer__col-title">Legal</div>
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+          <a href="#">Cookies</a>
+          <a href="#">Accesibilidad</a>
+        </div>
+      </nav>
+
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 APEX Fitness Inc. Todos los derechos reservados.</span>
+      <span>Hecho para personas que van en serio.</span>
+    </div>
+  </footer>
+
+  <script src="apex_main.js"></script>
+</body>
+</html>
